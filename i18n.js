@@ -1,0 +1,91 @@
+// 화면 문구 (영어 / 한국어)
+window.I18N = {
+  en: {
+    tagline: 'Learn Korean with real Korean friends.',
+    login: 'Log in', signup: 'Sign up', email: 'Email', password: 'Password (8+ characters)',
+    forgot: 'Forgot password?', sendReset: 'Send reset link', back: 'Back',
+    checkEmail: 'Check your email and click the confirmation link, then log in.',
+    resetSent: 'If that email has an account, a reset link is on its way.',
+    newPassword: 'New password', savePassword: 'Save password', passwordSaved: 'Password saved.',
+    setupTitle: 'Set up your profile', setupSub: 'No photos on Chingu. People meet through topics, not looks.',
+    nickname: 'Nickname', birthYear: 'Birth year', country: 'Country', nativeLang: 'I speak (native)',
+    learningLang: 'I am learning', level: 'Level', interests: 'Interests', bio: 'About me (optional)',
+    avatarColor: 'Avatar color', choose: 'Choose…',
+    beginner: 'Beginner', intermediate: 'Intermediate', advanced: 'Advanced',
+    pledgeTitle: 'Community pledge',
+    pledgeText: 'Chingu is for language and friendship only. No dating or flirting, no asking for phone numbers or other apps, no comments on looks. Breaking this gets you removed.',
+    pledgeAgree: 'I am 18 or older and I agree to the pledge.',
+    start: 'Start', save: 'Save', saved: 'Saved', cancel: 'Cancel', close: 'Close',
+    navRooms: 'Rooms', navChats: 'Chats', navMe: 'Me', navAdmin: 'Admin',
+    roomsTitle: 'Topic rooms', roomsSub: 'Join a topic and talk in small steps. Private chat opens only when both of you agree.',
+    roomDesc: { kbeauty: 'Skincare, makeup, Olive Young finds', kfood: 'Recipes, street food, convenience-store combos', kpop: 'Comebacks, lyrics, fan words', travel: 'Plan your trip, ask locals', free: 'Anything about Korea and your country' },
+    typeKorean: 'Write a message…', send: 'Send', noMessages: 'No messages yet. Say hello!',
+    correct: 'Correct', profile: 'Profile', report: 'Report', del: 'Delete', deleted: 'Deleted',
+    correcting: 'Correcting', correctedBy: 'corrected', original: 'Original',
+    requestChat: 'Ask to chat 1:1', requestNote: 'Short note (optional)', requestSent: 'Request sent',
+    requestPending: 'Request pending', alreadyFriends: 'Open chat', theyAsked: 'They asked you to chat. See Chats.',
+    block: 'Block', unblock: 'Unblock', blocked: 'Blocked', blockedUsers: 'Blocked users', noneBlocked: 'Nobody blocked.',
+    chatsTitle: 'Chats', received: 'Requests to you', sentReq: 'Sent requests', conversations: 'Conversations',
+    accept: 'Accept', decline: 'Decline', noChats: 'No conversations yet. Meet people in topic rooms first.',
+    waiting: 'Waiting', declined: 'Declined',
+    reportTitle: 'Report', reportWhy: 'What is wrong?', reportDetails: 'Details (optional)', reportSend: 'Send report', reportThanks: 'Thanks. We will review it.',
+    reasons: { dating: 'Dating or flirting', contact: 'Asked for contacts / other apps', harassment: 'Harassment or hate', spam: 'Spam or ads', minor: 'May be under 18', other: 'Something else' },
+    guardTitle: 'Not sent', guardText: 'This looks like asking for contact details or commenting on someone’s looks. Chingu is for language and friendship.', editMsg: 'Edit my message',
+    meTitle: 'My profile', editProfile: 'Edit profile', language: 'App language', logout: 'Log out',
+    deleteAccount: 'To delete your account, contact', banned: 'Your account is suspended for breaking the community pledge.',
+    adminTitle: 'Reports', noReports: 'No open reports.', resolve: 'Resolve', ban: 'Ban user', unban: 'Unban', isBanned: 'banned', reporter: 'Reporter', target: 'Reported',
+    configMissing: 'Add your Supabase URL and public key in config.js to start.',
+    error: 'Something went wrong', you: 'you', learning: 'learning', speaks: 'speaks', loading: 'Loading…'
+  },
+  ko: {
+    tagline: '진짜 한국 친구와 한국어를 배워요.',
+    login: '로그인', signup: '회원가입', email: '이메일', password: '비밀번호 (8자 이상)',
+    forgot: '비밀번호를 잊으셨나요?', sendReset: '재설정 링크 보내기', back: '뒤로',
+    checkEmail: '이메일의 인증 링크를 누른 뒤 로그인해 주세요.',
+    resetSent: '가입된 이메일이면 재설정 링크가 발송됩니다.',
+    newPassword: '새 비밀번호', savePassword: '비밀번호 저장', passwordSaved: '비밀번호를 저장했어요.',
+    setupTitle: '프로필 만들기', setupSub: 'Chingu에는 사진이 없어요. 외모가 아니라 관심사로 만나요.',
+    nickname: '닉네임', birthYear: '출생 연도', country: '나라', nativeLang: '모국어',
+    learningLang: '배우는 언어', level: '수준', interests: '관심사', bio: '자기소개 (선택)',
+    avatarColor: '아바타 색', choose: '선택…',
+    beginner: '초급', intermediate: '중급', advanced: '고급',
+    pledgeTitle: '커뮤니티 약속',
+    pledgeText: 'Chingu는 언어와 우정만을 위한 공간이에요. 데이팅·작업 걸기, 전화번호나 다른 앱 아이디 요구, 외모 평가는 금지예요. 어기면 이용이 정지돼요.',
+    pledgeAgree: '만 18세 이상이며 약속에 동의합니다.',
+    start: '시작하기', save: '저장', saved: '저장했어요', cancel: '취소', close: '닫기',
+    navRooms: '대화방', navChats: '채팅', navMe: '내 정보', navAdmin: '관리',
+    roomsTitle: '주제별 대화방', roomsSub: '주제로 만나 천천히 대화해요. 1:1 채팅은 두 사람이 모두 동의해야 열려요.',
+    roomDesc: { kbeauty: '스킨케어, 메이크업, 올리브영 추천', kfood: '레시피, 길거리 음식, 편의점 꿀조합', kpop: '컴백, 가사, 팬 용어', travel: '여행 계획, 현지인에게 묻기', free: '한국과 서로의 나라 이야기' },
+    typeKorean: '메시지를 입력하세요…', send: '보내기', noMessages: '아직 메시지가 없어요. 먼저 인사해 보세요!',
+    correct: '교정하기', profile: '프로필', report: '신고', del: '삭제', deleted: '삭제했어요',
+    correcting: '교정 중', correctedBy: '님의 문장을 교정', original: '원래 문장',
+    requestChat: '1:1 대화 요청', requestNote: '짧은 메모 (선택)', requestSent: '요청을 보냈어요',
+    requestPending: '요청 대기 중', alreadyFriends: '채팅 열기', theyAsked: '상대가 대화를 요청했어요. 채팅 탭을 확인하세요.',
+    block: '차단', unblock: '차단 해제', blocked: '차단했어요', blockedUsers: '차단한 사용자', noneBlocked: '차단한 사람이 없어요.',
+    chatsTitle: '채팅', received: '받은 요청', sentReq: '보낸 요청', conversations: '대화',
+    accept: '수락', decline: '거절', noChats: '아직 대화가 없어요. 먼저 주제별 대화방에서 사람들을 만나 보세요.',
+    waiting: '대기 중', declined: '거절됨',
+    reportTitle: '신고', reportWhy: '어떤 문제인가요?', reportDetails: '자세한 내용 (선택)', reportSend: '신고하기', reportThanks: '신고가 접수됐어요. 검토할게요.',
+    reasons: { dating: '데이팅·작업 걸기', contact: '연락처·다른 앱 요구', harassment: '괴롭힘·혐오', spam: '스팸·광고', minor: '미성년자로 보임', other: '기타' },
+    guardTitle: '보내지 않았어요', guardText: '연락처를 묻거나 외모를 평가하는 내용으로 보여요. Chingu는 언어와 우정을 위한 곳이에요.', editMsg: '메시지 고치기',
+    meTitle: '내 프로필', editProfile: '프로필 수정', language: '앱 언어', logout: '로그아웃',
+    deleteAccount: '계정 삭제를 원하시면 연락 주세요:', banned: '커뮤니티 약속 위반으로 계정이 정지되었어요.',
+    adminTitle: '신고 목록', noReports: '처리할 신고가 없어요.', resolve: '처리 완료', ban: '이용 정지', unban: '정지 해제', isBanned: '정지됨', reporter: '신고자', target: '신고 대상',
+    configMissing: 'config.js에 Supabase 주소와 공개용 키를 넣어 주세요.',
+    error: '문제가 생겼어요', you: '나', learning: '배우는 중', speaks: '모국어', loading: '불러오는 중…'
+  }
+};
+
+window.LANGS = [
+  ['ko','한국어 Korean'],['en','English'],['es','Español'],['ja','日本語'],['zh','中文'],['vi','Tiếng Việt'],
+  ['id','Bahasa Indonesia'],['th','ไทย'],['tl','Filipino'],['fr','Français'],['de','Deutsch'],['pt','Português'],
+  ['it','Italiano'],['ru','Русский'],['ar','العربية'],['hi','हिन्दी'],['tr','Türkçe'],['other','Other']
+];
+window.COUNTRIES = [
+  'Korea','United States','Canada','Mexico','Brazil','Argentina','Chile','Colombia','Peru','United Kingdom','France',
+  'Germany','Spain','Italy','Netherlands','Poland','Russia','Turkey','Japan','China','Taiwan','Hong Kong','Vietnam',
+  'Thailand','Philippines','Indonesia','Malaysia','Singapore','India','Australia','New Zealand','Egypt','Saudi Arabia',
+  'United Arab Emirates','Morocco','Nigeria','South Africa','Other'
+];
+window.INTERESTS = ['K-Pop','K-Beauty','K-Food','K-Drama','Travel','Fashion','Gaming','Movies','Webtoon','Sports','Study'];
+window.AVATAR_COLORS = ['#A5B4FC','#FF8A65','#6EE7B7','#FCD34D','#F9A8D4','#7DD3FC'];
